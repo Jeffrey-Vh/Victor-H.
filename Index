@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>A estrutura do html</title>
+        <style>
+            header{
+                background: color #8330aa;
+                color: #FFFFFF;
+                text-align:
+            }
+        </style>
+    </head>
+</html>
